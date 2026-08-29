@@ -2,7 +2,6 @@
 
 I like building things, experimenting with AI, and figuring out how different pieces of technology can work together.
 
-Currently exploring **AI/ML, full-stack development, and intelligent applications**.
 
 ---
 
