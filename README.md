@@ -18,13 +18,13 @@ Currently exploring **AI/ML, full-stack development, and intelligent application
 
 **Currently exploring**
 
-`Deep Learning` `NLP` `Multimodal AI`
+`Agentic AI` `NLP` `Multimodal AI`
 
 ---
 
 ### 🚀 Some things I've built
 
-**[CodePlayground](https://github.com/rishithav19)**
+**[CodePlayground](https://gitlab.com/we_capstone/codeplayground)**
 A browser-based coding environment built with React and Monaco Editor, with AI-powered contextual hints and debugging assistance.
 
 **[Multimodal Emotion Recognition](https://github.com/rishithav19/Multimodal-Emotion-Recognition)**
@@ -40,7 +40,7 @@ Learning → Building → Breaking things → Fixing them → Repeat.
 
 ### 🔗 Find me around the internet
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [LeetCode](YOUR_LEETCODE_URL) · [CodeChef](YOUR_CODECHEF_URL) · [GitLab](YOUR_GITLAB_URL)
+[LinkedIn](https://www.linkedin.com/in/rishithav/) · [LeetCode](https://leetcode.com/u/Rishitha_V/) · [CodeChef](https://www.codechef.com/users/rishithav19) · [GitLab](https://gitlab.com/rishithav19/)
 
 ---
 
